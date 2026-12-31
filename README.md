@@ -4,7 +4,7 @@ Skill cho Claude Code: Dựng video dọc 9:16 kiểu người ngồi nói cho k
 
 ## Cài
 ```bash
-git clone <địa chỉ kho> ~/.claude/skills/edit-kieu-xufei
+git clone git@github.com:nguyensuotcv-spec/edit-kieu-xufei.git ~/.claude/skills/edit-kieu-xufei
 pip3 install numpy Pillow
 ```
 Mở Claude Code và nói: "Dựng tập mới cho anh Thanh, clip nằm trong dự án CapCut ...".
