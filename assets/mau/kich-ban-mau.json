@@ -1,0 +1,196 @@
+{
+ "ten": "Thử kiểu Xufei",
+ "mau_nhan": "#D8E64A",
+ "canh": [
+  {
+   "t": 0,
+   "den": 1.2,
+   "loai": "anh",
+   "file": "~/TinChuan_1412/aves/hinh/ung_vien/hn_duong3.jpg",
+   "zoom": [
+    1.0,
+    1.05
+   ]
+  },
+  {
+   "t": 1.2,
+   "den": 2.4,
+   "loai": "anh",
+   "file": "~/TinChuan_1412/aves/hinh/ung_vien/av3.jpg",
+   "zoom": [
+    1.08,
+    1.0
+   ]
+  },
+  {
+   "t": 2.4,
+   "den": 5.0,
+   "loai": "nguoi",
+   "chuyen": "loe",
+   "zoom": [
+    1,
+    1
+   ]
+  },
+  {
+   "t": 5.0,
+   "den": 6.6,
+   "loai": "nguoi",
+   "phong": 1.25
+  },
+  {
+   "t": 6.6,
+   "den": 10.2,
+   "loai": "the",
+   "cac_the": [
+    {
+     "file": "~/TinChuan_1412/aves/hinh/ung_vien/av4.jpg",
+     "t": 6.7
+    },
+    {
+     "file": "~/TinChuan_1412/aves/hinh/ung_vien/av2.jpg",
+     "t": 8.2
+    }
+   ],
+   "tieng": "vut"
+  },
+  {
+   "t": 10.2,
+   "den": 12.6,
+   "loai": "anh",
+   "file": "~/TinChuan_1412/aves/hinh/ung_vien/av1.jpg",
+   "soi": [
+    0.62,
+    0.3,
+    1.5,
+    1.1
+   ]
+  },
+  {
+   "t": 12.6,
+   "den": 15.4,
+   "loai": "tach_nen",
+   "file": "~/TinChuan_1412/aves/gen/thanh_tach_nen.png",
+   "nen_file": "~/TinChuan_1412/aves/hinh/ung_vien/av2.jpg"
+  },
+  {
+   "t": 15.4,
+   "den": 18.4,
+   "loai": "anh_khung",
+   "file": "~/TinChuan_1412/aves/hinh/aves/store.jpg",
+   "nhan": "Cửa hàng AVES"
+  },
+  {
+   "t": 18.4,
+   "den": 20.8,
+   "loai": "luoi",
+   "cac_anh": [
+    "~/TinChuan_1412/aves/hinh/aves/phukien.jpg",
+    "~/TinChuan_1412/aves/hinh/ung_vien/av2.jpg",
+    "~/TinChuan_1412/aves/hinh/aves/store.jpg",
+    "~/TinChuan_1412/aves/hinh/ung_vien/av1.jpg"
+   ]
+  },
+  {
+   "t": 20.8,
+   "den": 22.6,
+   "loai": "clip",
+   "file": "~/TinChuan_1412/viettel5g/clip/c_vnn_td1.mp4",
+   "tu": 1.0
+  },
+  {
+   "t": 22.6,
+   "den": 26.0,
+   "loai": "nguoi",
+   "chuyen": "loe"
+  }
+ ],
+ "chu": [
+  {
+   "t": 0,
+   "den": 2.4,
+   "dan": "Mỗi ngày đi làm",
+   "khoa": "Tắc Đường",
+   "vao": "phai",
+   "t_khoa": 0.3,
+   "y": 420
+  },
+  {
+   "t": 2.55,
+   "den": 5,
+   "sub": "Chào mọi người",
+   "y": 420
+  },
+  {
+   "t": 5.1,
+   "den": 6.5,
+   "khoa": "Đi Khác",
+   "dan": "hôm nay mình",
+   "vao": "phong",
+   "mau": true,
+   "y": 430
+  },
+  {
+   "t": 7,
+   "den": 10.2,
+   "vien": [
+    "Nhà máy",
+    "Xưởng máy"
+   ],
+   "moc": [
+    7.0,
+    8.4
+   ],
+   "y": 960
+  },
+  {
+   "t": 10.3,
+   "den": 12.5,
+   "khoa": "Nhìn Kỹ",
+   "phu": "từng chi tiết",
+   "vao": "go",
+   "y": 430
+  },
+  {
+   "t": 12.9,
+   "den": 15.4,
+   "khoa": "Người Làm Xe",
+   "so": 1,
+   "vao": "hien",
+   "y": 400
+  },
+  {
+   "t": 15.9,
+   "den": 18.3,
+   "khoa": "Ghé Thử",
+   "phu": "cuối tuần này",
+   "vao": "trai",
+   "y": 1290
+  },
+  {
+   "t": 18.6,
+   "den": 20.7,
+   "sub": "phóng vào từng góc nhỏ",
+   "y": 360
+  },
+  {
+   "t": 22.8,
+   "den": 24.2,
+   "cot": [
+    "Còn bạn,",
+    "đi làm",
+    "bằng gì?"
+   ],
+   "x": 380,
+   "y": 420
+  },
+  {
+   "t": 24.3,
+   "den": 26,
+   "khoa": "Bình Luận",
+   "dan": "Kể ở phần",
+   "mau": true,
+   "y": 430
+  }
+ ]
+}

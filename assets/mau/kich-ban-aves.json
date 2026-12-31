@@ -1,0 +1,23 @@
+{
+ "tap": "Tập 2",
+ "doan": [{"file": "chinh_dien.mov", "tu": 1.2, "dai": 14.0}, {"file": "chinh_dien.mov", "tu": 17.0, "dai": 12.0}],
+ "giong": {"chinh_dien.mov": "chinh_dien_sach.wav"},
+ "goc_khac": [{"t": 22.0, "den": 25.4, "file": "goc_nghieng.mov", "tu": 26.3}],
+ "zoom": [[1.1, "vao"], [2.7, "ve"], [5.0, "vao"], [7.0, "ve"], [14.0, "chu_de"], [18.0, "ve_ngay"]],
+ "chu": [
+  {"t": 0.9, "den": 1.9, "dan": "tôi là"},
+  {"t": 1.1, "den": 1.9, "khoa": "THANH", "px": 150},
+  {"t": 2.0, "den": 4.4, "dan": "Nhà sáng lập công ty công nghệ", "y": 278, "px": 50},
+  {"t": 4.7, "den": 6.8, "dan": "mỗi quyết định"},
+  {"t": 5.0, "den": 6.8, "khoa": "ĐÁNH ĐỔI", "icon": "danh_doi", "tieng": "xoet_giay"},
+  {"t": 18.1, "den": 21.2, "dan": "hình thành"},
+  {"t": 18.6, "den": 21.2, "khoa": "SẢN PHẨM"}
+ ],
+ "logo": [{"t": 3.1, "den": 4.4}],
+ "ten_series": [{"moc": [7.6, 7.9, 8.1], "den": 9.4, "sau_dau": true}],
+ "theo_doi": [{"t": 11.2, "den": 12.8}],
+ "chu_de": [{"t": 14.0, "den": 17.8, "so": "1", "dan": "chủ đề đầu tiên", "khoa": [["CON NGƯỜI", 15.0]]}],
+ "anh": [{"t": 18.0, "den": 21.2, "file": "~/TinChuan_1412/aves/kho-anh/nha-may/fact-frame-welding.jpg", "o": "kin", "tam": [0.52, 0.5]}],
+ "nhac": "nhac_nen.wav",
+ "ket": 2.6
+}
